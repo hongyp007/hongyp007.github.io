@@ -465,6 +465,9 @@ a.tag.link-tag:hover{background:#136c3d;border-color:#136c3d;color:#fff;text-dec
 .detail-text h3{font-size:23px;line-height:1.25;margin:0 0 16px;font-weight:690;letter-spacing:-.4px}
 .detail-content p{font-size:15.8px;line-height:1.7;color:var(--ink-soft);margin:0 0 14px}
 .detail-content p:last-child{margin-bottom:0}
+.detail-content .detail-meta{font-size:13.8px;color:var(--ink-faint);margin:0 0 14px}
+.detail-content ul{margin:0 0 14px;padding-left:20px}
+.detail-content li{font-size:15.8px;line-height:1.7;color:var(--ink-soft);margin:0 0 8px}
 .detail-content .detail-note{
   font-size:13.8px;color:var(--ink-faint);border-left:2px solid var(--rule);
   padding-left:12px;margin-top:16px;
@@ -1166,19 +1169,31 @@ nav .wrap{position:relative}
           <img src="assets/projects/ao-spacebeam.jpg" alt="The near-infrared adaptive optics bench, as shown by Spacebeam"></div>
         <div class="card-body">
           <h3>Near-Infrared Adaptive Optics Design</h3>
-          <p>A graduate-course team project to design a near-infrared adaptive optics system:
-             Zemax optical design, CAD drawings and a technical manual. The design was delivered to
-             the optical communications company <a href="https://spacebeam.co.kr/" target="_blank" rel="noopener">Spacebeam</a>.</p>
+          <p>A three-member course team project (Sep 2025 – Mar 2026): we designed a near-infrared
+             adaptive optics system and delivered the Zemax design, CAD drawings and technical manual to
+             the optical communications company <a href="https://spacebeam.co.kr/" target="_blank" rel="noopener">Spacebeam</a>. I advised on hardware and
+             mounting, wrote most of the reports and the manual, and gave the team presentations.</p>
           <div class="foot"><span class="tag">Team project</span><span class="tag pub">Delivered</span><a class="tag link" href="https://spacebeam.co.kr/tech-ao" target="_blank" rel="noopener">Spacebeam&nbsp;↗</a></div>
       <div class="detail" hidden>
         <!-- Add more <figure class="shot"> blocks here as you supply photos. -->
         <figure class="shot"><img src="assets/projects/ao-spacebeam.jpg" alt="The adaptive optics bench, as shown by Spacebeam"><figcaption>The adaptive optics bench as it appears on Spacebeam's adaptive optics page (image: Spacebeam).</figcaption></figure>
         <figure class="shot"><img src="assets/ao-prototype.jpg" alt="Scale opto-mechanical mockup of the adaptive optics bench"><figcaption>Our 3D-printed scale mock-up of the same bench layout.</figcaption></figure>
         <div class="detail-body">
-  <p>A graduate-course team project to design a near-infrared adaptive optics system. We
-  produced the optical design in Zemax, the opto-mechanical CAD drawings, and a technical
-  manual, and delivered the design to <a href="https://spacebeam.co.kr/" target="_blank" rel="noopener">Spacebeam</a>, a company building optical ground stations
-  for satellite laser communication.</p>
+  <p class="detail-meta">Topics in Current Astronomy (Adaptive Optics and Optical Interferometry), SNU · Sep 2025 – Mar 2026</p>
+  <p>In a three-member team, we designed a near-infrared adaptive optics system and delivered the
+  Zemax optical design, CAD drawings, and technical manual to <a href="https://spacebeam.co.kr/" target="_blank" rel="noopener">Spacebeam</a>, an optical
+  communications company. My teammates led the Zemax design and the CAD drawings, and I
+  contributed in three ways:</p>
+  <ul>
+    <li><b>Hardware:</b> Drawing on my hands-on experience building the 7DT filter-transmittance
+    setup, I recommended optical components, checked whether each part could actually be
+    mounted, and proposed several mounting and layout options, including folding the optical
+    path when the system did not fit in the available space.</li>
+    <li><b>Design questions:</b> My questions helped the team pin down basic design parameters,
+    such as the field of view, and add design considerations we had not yet included.</li>
+    <li><b>Documentation and presentations:</b> I structured and wrote most of the reports and the
+    technical manual, edited them into their final form, and gave the team presentations.</li>
+  </ul>
   <p>The first image is the bench as Spacebeam presents it; the second is our 3D-printed scale
   mock-up of the same layout.</p>
         </div>
@@ -1719,7 +1734,7 @@ nav .wrap{position:relative}
   <canvas id="skyfoot" aria-hidden="true"></canvas>
   <div class="wrap">
     <div><a href="mailto:hongyp007@snu.ac.kr">hongyp007@snu.ac.kr</a> &nbsp;·&nbsp; Seoul National University, Seoul, Korea</div>
-    <div>Last updated November 2026</div>
+    <div>Last updated December 2026</div>
   </div>
 </footer>
 
